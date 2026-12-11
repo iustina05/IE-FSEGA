@@ -14,10 +14,3 @@ Unele fișiere sunt gândite să fie deschise direct în **Obsidian** și se baz
 * **Better Quiz Box**, **Spaced Repetition** sau **Quizzable** — pentru întrebări, quiz-uri și recapitulare activă
 
 Dacă deschizi notițele într-un editor simplu de text sau fără pluginurile respective, conținutul brut poate arăta diferit față de cum e gândit în Obsidian.
-
-## Dacă vrei să descarci tot
-
-Poți să răsfoiești direct folderele de aici sau să clonezi repository-ul la tine:
-
-```bash
-git clone [https://github.com/iustina05/IE-FSEGA.git](https://github.com/iustina05/IE-FSEGA.git)
