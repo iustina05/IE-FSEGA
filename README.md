@@ -1,4 +1,4 @@
-# IE — FSEGA (`IE-FSEGA`)
+# IE — FSEGA
 
 Notițele, cursurile, seminariile și materialele mele de la Informatică Economică (FSEGA). Repo-ul este în plină mișcare și va fi actualizat pe parcurs — încă nici nu am dat prima sesiune.
 
